@@ -1,0 +1,6 @@
+<group name="nessus,vulnerability,">
+  <rule id="100100" level="5">
+    <decoded_as>nessus</decoded_as>
+    <description>Nessus: vulnerabilite $(nessus_severity) sur $(nessus_host) - CVSS $(nessus_cvss) - plugin $(nessus_plugin_id)</description>
+  </rule>
+</group>

@@ -1,0 +1,9 @@
+<decoder name="nessus">
+  <program_name>^nessus</program_name>
+</decoder>
+
+<decoder name="nessus-fields">
+  <parent>nessus</parent>
+  <regex>host=(\S+) cve=(\S+) cvss=(\S+) severity=(\S+) plugin_id=(\d+) plugin_name="(\.+)"</regex>
+  <order>nessus_host,nessus_cve,nessus_cvss,nessus_severity,nessus_plugin_id,nessus_plugin_name</order>
+</decoder>
