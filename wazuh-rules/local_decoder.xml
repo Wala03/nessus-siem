@@ -4,6 +4,6 @@
 
 <decoder name="nessus-fields">
   <parent>nessus</parent>
-  <regex>host=(\S+) cve=(\S+) cvss=(\S+) severity=(\S+) plugin_id=(\d+) plugin_name="(\.+)"</regex>
-  <order>nessus_host,nessus_cve,nessus_cvss,nessus_severity,nessus_plugin_id,nessus_plugin_name</order>
+  <regex>host=(\S+) cve=(\S+) cvss=(\S+) severity=(\S+) plugin_id=(\d+) plugin_name="(\.+)" scan_date=(\d+)</regex>
+  <order>nessus_host,nessus_cve,nessus_cvss,nessus_severity,nessus_plugin_id,nessus_plugin_name,nessus_scan_date</order>
 </decoder>
